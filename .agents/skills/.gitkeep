@@ -1,0 +1,3 @@
+# Shared skills live here (the single editable source of truth).
+# Linked skills in .claude/skills, .workbuddy/skills, .codebuddy/skills
+# point to this directory. Keep this placeholder so the directory is tracked.

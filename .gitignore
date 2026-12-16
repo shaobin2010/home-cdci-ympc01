@@ -1,2 +1,16 @@
-﻿cdciapi
-ympc_firmware
+# 由 wp-code-home-repo-bootstrap 生成。
+# 只写入已确认的目录；不对其他目录名做任何假设。
+
+# 已确认的子仓库
+/cdciapi/
+/ympc_firmware/
+
+# 已确认忽略的其他目录
+# （无）
+
+# harness 目录：本机运行状态与 Linked skills 链接所在处
+# 技能真身在 .agents/skills/，这里没有需要版本控制的内容
+# 如需共享某个 harness 配置，写例外行，例如：!/.claude/commands/
+/.claude/
+/.codebuddy/
+/.workbuddy/
